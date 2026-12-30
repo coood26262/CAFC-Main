@@ -1,1008 +1,208 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en-CA">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Earn up to $500 via Interac e-Transfer with Freecash. Select 21+ (21–29) during signup, complete 1–4 app offers, and cash out your rewards.">
-  <title>Interac e-Transfer × Freecash | Earn up to $500</title>
-  <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGYiUfGrxi1JpOcmSDqw6MxNWfTi-4OjBtxcpmGAe1yxvzMuY9omK7No2z&s=10">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFD100" />
+  <meta name="description" content="Earn up to $500 via Interac e-Transfer with Freecash. Complete app offers and cash out instantly." />
+  <title>Interac e-Transfer × Freecash — Earn up to $500</title>
+  <link rel="icon" type="image/png" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGYiUfGrxi1JpOcmSDqw6MxNWfTi-4OjBtxcpmGAe1yxvzMuY9omK7No2z&s=10" />
+
+  <!-- TikTok Pixel Code Start -->
+  <script>
+  !function (w, d, t) {
+    w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+  var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+  ;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+    ttq.load('DB8N9BJC77U3SVPIKHD0');
+    ttq.page();
+    ttq.track('ViewContent', {
+      "contents": [
+        {
+          "content_id": "etransfer_rewards",
+          "content_type": "product",
+          "content_name": "Interac e-Transfer Rewards"
+        }
+      ],
+      "value": 500,
+      "currency": "CAD"
+    });
+  }(window, document, 'ttq');
+  </script>
+  <!-- TikTok Pixel Code End -->
+
   <style>
-    :root{--teal:#007782;--green:#00ce78;--ink:#111;--muted:#596b70;--line:#e3e8ea;--chip:#e7f4f4}
-    *{box-sizing:border-box;margin:0;padding:0}
-    [hidden]{display:none!important}
-    html,body{min-height:100%;background:#f6f8f8}
-    html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
-    body{color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-    button,a{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}
-    .site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid #eef1f2}
-    .nav{display:flex;align-items:center;justify-content:space-between;max-width:1440px;height:56px;margin:auto;padding:0 16px}
-    .logo{display:block;height:32px;width:auto}.partner{display:flex;align-items:center;gap:7px;color:#506063;font-size:12px;font-weight:700}.partner img{width:24px;height:24px;border-radius:6px}
-    .search-wrap{max-width:1440px;margin:auto;padding:0 16px 8px}.search{display:flex;align-items:center;height:44px;border-radius:8px;background:#eef3f3;overflow:hidden;color:#8b989c;font-size:15px}.catalogue{padding:0 12px;color:#222;font-weight:600}.search-split{height:22px;width:1px;background:#d5dee0}.search-field{padding:0 12px}
-    .chips{display:flex;gap:8px;max-width:1440px;margin:auto;padding:2px 16px 12px;overflow:auto;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chip{flex:none;padding:9px 14px;border:1.5px solid #d7dee1;border-radius:99px;background:white;color:#222;font-size:14px;font-weight:600}.chip.on{border-color:var(--teal);background:var(--chip);color:var(--teal)}
-    main{width:min(100%,560px);margin:auto;padding:14px 16px calc(120px + env(safe-area-inset-bottom,0px))}
-    .hero-card{padding:20px 18px 16px;border-radius:24px;color:white;background:radial-gradient(circle at 95% 0%,rgba(255,255,255,.26),transparent 42%),var(--teal)}
-    .brand-pair{display:flex;align-items:center;gap:10px}.brand-pair img{width:47px;height:47px;border-radius:12px}.brand-pair b{font-size:21px;color:rgba(255,255,255,.8)}
-    .eyebrow{margin-top:14px;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#b8ffde}
-    h1{margin-top:8px;font-size:clamp(29px,8vw,40px);font-weight:800;line-height:1.02;letter-spacing:-.045em}
-    .unlock-line{margin-top:9px;font-size:15px;font-weight:600;line-height:1.4}
-    .card-stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:17px;padding:11px 4px;border-radius:16px;background:rgba(0,0,0,.16);text-align:center}.card-stats div{padding:0 4px}.card-stats div+div{border-left:1px solid rgba(255,255,255,.22)}.card-stats strong{display:block;font-size:clamp(16px,5vw,21px);font-weight:800}.card-stats span{display:block;margin-top:3px;color:rgba(255,255,255,.73);font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-    .quiz{margin-top:19px}.quiz-meta{display:flex;justify-content:space-between;margin-bottom:10px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.progress{height:6px;margin-bottom:15px;border-radius:99px;background:#d7e4e4;overflow:hidden}.progress-fill{height:100%;width:33%;background:var(--teal);transition:width .25s ease}.quiz h2{font-size:clamp(24px,6vw,32px);font-weight:800;line-height:1.08;letter-spacing:-.04em}.quiz-sub{margin-top:7px;color:var(--muted);font-size:14px;line-height:1.45}.options{display:grid;gap:10px;margin-top:18px}.option{display:flex;align-items:center;justify-content:space-between;width:100%;padding:16px 18px;border:1.5px solid #d7e0e2;border-radius:18px;background:white;color:#111;text-align:left;font-weight:600}.option:hover,.option:focus-visible{border-color:var(--teal);outline:none}.option-content{display:flex;align-items:center;min-width:0}.option-text{line-height:1.3}.option-badge{display:inline-block;margin-left:7px;padding:3px 7px;border-radius:99px;background:#e7f4f4;color:var(--teal);font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}.radio{display:inline-block;width:18px;height:18px;margin-right:12px;border:2px solid #c5d0d4;border-radius:50%;vertical-align:-3px;flex:none}.arrow{font-size:22px;color:#8b989c}
-    .final-top{text-align:center}.final-top .brand-pair{justify-content:center}.final-top h2{margin-top:12px;font-size:clamp(32px,8vw,43px);font-weight:800;line-height:1.03;letter-spacing:-.05em}.final-top h2 em{color:var(--teal);font-style:normal}.final-top p{max-width:440px;margin:9px auto 0;color:var(--muted);font-size:14px;line-height:1.42}
-    .final-offer{margin-top:15px;padding:16px;border:1px solid rgba(255,255,255,.12);border-radius:22px;background:linear-gradient(115deg,#101b1d,#123d40);color:#fff;box-shadow:0 9px 24px rgba(8,40,43,.12)}.final-offer-main{display:flex;align-items:center;gap:11px}.final-offer-logo{position:relative;width:54px;height:54px;flex:0 0 54px}.final-offer-logo>img{display:block;width:46px;height:46px;border-radius:12px}.final-offer-logo span{position:absolute;right:0;bottom:0;width:24px;height:24px;border:2px solid #123d40;border-radius:8px;overflow:hidden}.final-offer-logo span img{display:block;width:100%;height:100%;object-fit:cover}.final-offer-copy{flex:1;min-width:0}.final-offer-copy span{display:block;color:#93f3d1;font-size:10px;font-weight:800;letter-spacing:.12em}.final-offer-copy strong{display:block;margin-top:3px;font-size:19px;line-height:1.1}.final-offer-copy p{margin-top:3px;color:rgba(255,255,255,.68);font-size:11px;line-height:1.3}.final-offer-amount{text-align:right;flex:none}.final-offer-amount strong{display:block;color:#91f6c5;font-size:26px;font-weight:800;letter-spacing:-.04em}.final-offer-amount span{display:block;color:rgba(255,255,255,.55);font-size:10px;font-weight:800;letter-spacing:.12em}.reserve-bar{display:flex;align-items:center;gap:7px;margin-top:13px;padding-top:11px;border-top:1px solid rgba(255,255,255,.15);font-size:12px;white-space:nowrap}.reserve-time{min-width:35px;color:#91f6c5;font-weight:800;font-variant-numeric:tabular-nums}.reserve-track{flex:1;height:6px;margin-left:5px;border-radius:99px;background:rgba(255,255,255,.17);overflow:hidden}.reserve-fill{display:block;width:100%;height:100%;background:var(--teal)}.result-echo{margin-top:9px;color:var(--muted);font-size:12px;font-weight:600;text-align:center}
-    .steps{display:grid;gap:9px;margin-top:16px}.step{display:flex;align-items:flex-start;gap:13px;padding:13px;border:1px solid var(--line);border-radius:17px;background:white}.step-number{display:grid;place-items:center;width:39px;height:39px;flex:0 0 39px;border-radius:12px;background:var(--teal);color:white;font-size:17px;font-weight:800}.step h3{font-size:16px;letter-spacing:-.02em}.step p{margin-top:3px;color:var(--muted);font-size:13px;line-height:1.4}.step-tip{display:inline-block;margin-top:7px;padding:5px 8px;border-radius:8px;background:#e3f8ed;color:#087543;font-size:12px;font-weight:800;line-height:1.25}.step-tip.warning{background:#fff3dd;color:#8a5a00}.verify{margin-top:13px;padding:15px;border-radius:17px;background:#10292c;color:white}.verify strong{color:#91f6c5;font-size:12px;text-transform:uppercase;letter-spacing:.06em}.verify p{margin-top:5px;color:rgba(255,255,255,.82);font-size:13px;line-height:1.45}
-    .final-guide{margin:20px 0 0;padding:0;color:#111;font-family:Outfit,Inter,sans-serif}.guide-badge{display:inline-flex;align-items:center;padding:6px 12px;border:1px solid rgba(0,119,130,.35);border-radius:99px;background:#e7f4f4;color:var(--teal);font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}.guide-title{margin:14px 0 13px;color:#111;font-size:28px;font-weight:800;letter-spacing:-.045em}
-      .final-guide .steps{margin-top:0;gap:11px}.final-guide .step{display:flex;align-items:flex-start;gap:12px;min-height:124px;padding:15px 14px;border:1px solid #d8e4e5;border-radius:19px;background:#fff;color:#111;box-shadow:0 5px 16px rgba(20,61,72,.05)}.step-icon-wrap{display:grid;place-items:center;width:48px;height:48px;flex:0 0 48px;border-radius:14px;background:#e7f4f4;overflow:hidden}.step-icon-wrap img{width:100%;height:100%;object-fit:cover}.step-icon-wrap svg{width:25px;height:25px;stroke:var(--teal);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.step-copy{flex:1;min-width:0}.final-guide .step h3{font-size:18px;font-weight:700;color:#111;line-height:1.15}.final-guide .step p{margin-top:5px;color:#617379;font-size:13.5px;line-height:1.4}.final-guide .step-number{width:30px;height:30px;flex:0 0 30px;margin-left:auto;border-radius:50%;background:var(--teal);color:#fff;font-size:14px}.final-guide .step-tip{margin-top:9px;border:1px solid #b9e5d2;background:#eaf8f2;color:#087543;font-size:11px}.method-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}.method-chip{display:inline-flex;align-items:center;gap:5px;padding:4px 8px;border:1px solid #d3e0e2;border-radius:8px;background:#f6f9f9;color:#44565b;font-size:11px;font-weight:700}.method-chip img{display:block;width:13px;height:13px;object-fit:contain}
-    .featured-offer{display:flex;align-items:center;gap:12px;width:100%;margin-top:13px;padding:14px;border:1.5px solid rgba(0,119,130,.38);border-radius:18px;background:#f3f9f9;color:#111;text-align:left}.featured-offer img{width:52px;height:52px;flex:0 0 52px;border-radius:14px}.featured-offer-copy{flex:1;min-width:0}.featured-offer-copy span{display:block;color:var(--teal);font-size:10.5px;font-weight:800;letter-spacing:.08em}.featured-offer-copy strong{display:block;margin-top:3px;font-size:17px}.featured-offer-copy small{display:block;margin-top:4px;color:#64767c;font-size:12px;line-height:1.3}.featured-offer-arrow{display:grid;place-items:center;width:32px;height:32px;flex:0 0 32px;border-radius:99px;background:var(--teal);color:#fff;font-size:21px}
-    .final-guide .verify{margin-top:14px;padding:15px 16px;border:1.5px solid rgba(0,119,130,.38);border-radius:18px;background:#fff}.final-guide .verify strong{display:inline-block;padding:4px 10px;border-radius:99px;background:var(--teal);color:#fff;font-size:10.5px}.final-guide .verify p{margin-top:9px;color:#45575c;font-size:13.5px}.trust-strip{display:grid;grid-template-columns:repeat(3,1fr);margin-top:14px;padding:14px 5px;border:1px solid #dbe5e6;border-radius:16px;background:#f5f8f8;text-align:center}.trust-strip div{padding:0 5px}.trust-strip div+div{border-left:1px solid #d6e1e2}.trust-strip strong{display:block;color:#172326;font-size:18px}.trust-strip span{display:block;margin-top:3px;color:#7b8b90;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
-    .community{margin-top:35px}.community h2{margin-bottom:12px;font-size:25px;font-weight:800;letter-spacing:-.04em}.comments-note{margin:-5px 0 14px;color:var(--muted);font-size:12px}.faq{padding:14px 0;border-top:1px solid var(--line)}.faq h3{font-size:15px}.faq p{margin-top:5px;color:var(--muted);font-size:13px;line-height:1.5}
-    .tt-comments { text-align:left; }
-    .tt-comments-header { display:flex; align-items:center; justify-content:space-between; margin:0 0 16px; }
-    .tt-comments-title { font-size:14px; font-weight:700; color:#111; }
-    .tt-comments-count { font-size:13px; font-weight:600; color:#9a9a9a; }
-    .tt-thread { margin-bottom:4px; }
-    .tt-msg { display:flex; gap:10px; margin-bottom:10px; }
-    .tt-msg.reply { margin-left:42px; }
-    .tt-pfp { width:36px; height:36px; border-radius:50%; flex-shrink:0; display:grid; place-items:center; font-size:13px; font-weight:800; color:#fff; }
-    .tt-msg-body { flex:1; min-width:0; }
-    .tt-user { font-size:14px; font-weight:800; color:#000; letter-spacing:-.02em; }
-    .tt-text { font-size:14px; color:#1a1a1a; line-height:1.45; margin-top:2px; }
-    .tt-proof-img { width:100%; max-width:220px; border-radius:16px; margin-top:8px; display:block; border:1px solid var(--line); }
-    .tt-meta { display:flex; align-items:center; gap:12px; margin-top:6px; }
-    .tt-time, .tt-likes { font-size:12px; color:#9a9a9a; }
-    .tt-likes { display:flex; align-items:center; gap:3px; }
-    .tt-likes svg { width:12px; height:12px; }
-    .tt-reply-toggle { font-size:13px; font-weight:700; color:var(--teal); cursor:pointer; border:none; background:none; padding:0; margin-top:6px; }
-    .tt-replies { display:none; }
-    .tt-replies.open { display:block; margin-top:10px; }
-    .tt-divider { height:1px; background:var(--line); margin:14px 0; }
-    .cta{position:fixed;z-index:30;right:18px;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:18px;width:min(calc(100% - 36px),520px);margin:auto;padding:19px;border:0;border-radius:99px;background:var(--teal);color:white;font-size:17px;font-weight:800;text-align:center;box-shadow:0 8px 24px rgba(0,119,130,.2)}
-    .age-modal{position:fixed;z-index:60;inset:0;display:grid;place-items:center;padding:20px;background:rgba(6,25,28,.68);backdrop-filter:blur(5px)}.age-modal-card{width:min(100%,390px);padding:22px;border-radius:22px;background:#fff;box-shadow:0 24px 70px rgba(0,0,0,.28);text-align:center}.age-modal-icon{display:grid;place-items:center;width:48px;height:48px;margin:0 auto;border-radius:15px;background:var(--chip);color:var(--teal);font-size:20px;font-weight:800}.age-modal h2{margin-top:13px;font-size:24px;letter-spacing:-.04em}.age-modal p{margin-top:8px;color:var(--muted);font-size:14px;line-height:1.5}.age-modal button{width:100%;margin-top:17px;padding:14px;border:0;border-radius:999px;background:var(--teal);color:#fff;font-weight:800}
-    footer{max-width:560px;margin:-100px auto 0;padding:0 16px calc(130px + env(safe-area-inset-bottom,0px));color:#87959b;font-size:11px;line-height:1.5;text-align:center}
-    @media(max-width:600px){
-      .site-header{position:relative}.site-header .nav{height:48px}.logo{height:26px}
-      .search-wrap{padding-bottom:4px}.search{height:36px;font-size:13px}.chips{padding:0 16px 8px;gap:6px}.chip{padding:6px 11px;font-size:12px}
-      main{padding-top:9px}.hero-card{padding:13px 15px;border-radius:18px}.hero-card .brand-pair img{width:29px;height:29px;border-radius:8px}.hero-card .brand-pair b{font-size:16px}.eyebrow{display:none}
-      h1{margin-top:8px;font-size:clamp(23px,6.4vw,29px);line-height:1.04}.unlock-line{margin-top:6px;font-size:13px;line-height:1.3}
-      .card-stats{margin-top:10px;padding:8px 3px;border-radius:13px}.card-stats strong{font-size:20px}.card-stats span{font-size:9px;letter-spacing:.06em}.quiz{margin-top:15px}.quiz h2{font-size:24px}.options{gap:8px;margin-top:14px}.option{padding:14px 15px;border-radius:15px;font-size:14px}
-      body.final-state .site-header,body.final-state .hero-card{display:none}body.final-state main{padding-top:12px}body.final-state .final-top .brand-pair img{width:36px;height:36px;border-radius:9px}body.final-state .final-top h2{font-size:clamp(30px,8vw,35px)}body.final-state .final-top p{font-size:13px}.final-offer{padding:14px;border-radius:19px}.final-offer-logo{width:48px;height:48px;flex-basis:48px}.final-offer-logo>img{width:42px;height:42px}.final-offer-logo span{width:21px;height:21px}.final-offer-copy strong{font-size:17px}.final-offer-amount strong{font-size:23px}
-      .step{padding:11px}.step-number{width:34px;height:34px;flex-basis:34px}.cta{padding:16px;font-size:16px}
+    :root {
+      --green: #FFD100;
+      --green-soft: rgba(255, 209, 0, .12);
+      --ink: #0A0800;
+      --panel: #1A1500;
+      --muted: rgba(255,255,255,.56);
+      --line: rgba(255,255,255,.10);
     }
-    @media(max-width:360px){.partner span{display:none}}
-  
-    .quiz-context{margin-top:10px;padding:11px 13px;border-radius:13px;background:#eaf4f5;border:1px solid #d2e4e6;color:#284b50;font-size:13.5px;font-weight:500;line-height:1.45}
-    .age-guide-card{margin-top:14px;padding:16px 14px;border:1.5px solid rgba(0,119,130,.35);border-radius:19px;background:#fff;box-shadow:0 6px 20px rgba(0,119,130,.06);text-align:center}
-    .age-guide-header{display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:6px}
-    .age-badge{display:inline-block;padding:3px 9px;border-radius:99px;background:#ffefe5;color:#c2410c;font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
-    .age-guide-card h4{font-size:16.5px;font-weight:800;color:#111;letter-spacing:-.02em}
-    .age-guide-sub{color:#596b70;font-size:13px;line-height:1.4;max-width:440px;margin:4px auto 12px}
-    .age-guide-sub strong{color:var(--teal);font-weight:800}
-    .age-guide-img-wrap{position:relative;display:inline-block;max-width:270px;width:100%;margin:0 auto;border-radius:16px;overflow:hidden;border:2px solid var(--teal);box-shadow:0 8px 24px rgba(0,0,0,.15)}
-    .age-screenshot{display:block;width:100%;height:auto}
-    .age-target-highlight{position:absolute;left:3.3%;top:69.35%;width:44.7%;height:6.45%;border:2.5px solid #00ce78;border-radius:99px;box-shadow:0 0 0 3px rgba(0,206,120,.4),0 0 16px rgba(0,206,120,.7);pointer-events:none;animation:pulse-ring 1.8s infinite}
-    .highlight-pointer{position:absolute;top:-20px;left:50%;transform:translateX(-50%);background:#00ce78;color:#05241b;font-size:9.5px;font-weight:800;padding:2px 7px;border-radius:5px;letter-spacing:.06em;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.3)}
-    @keyframes pulse-ring{0%{box-shadow:0 0 0 0 rgba(0,206,120,.8),0 0 12px rgba(0,206,120,.6)}70%{box-shadow:0 0 0 9px rgba(0,206,120,0),0 0 20px rgba(0,206,120,0)}100%{box-shadow:0 0 0 0 rgba(0,206,120,0)}}
-    .age-guide-callout{margin-top:11px;display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:99px;background:#e7f4f4;border:1.5px solid var(--teal);color:var(--teal);font-size:12.5px;font-weight:800}
-    .age-guide-callout strong{text-decoration:underline}
-    .highlight-step{border-color:rgba(0,119,130,.4)!important;background:linear-gradient(180deg,#fff 0%,#f5fafb 100%)!important}
-  
-    .crucial-modal{position:fixed;z-index:999;inset:0;display:grid;place-items:center;padding:16px;background:rgba(6,25,28,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);overflow-y:auto;opacity:0;pointer-events:none;transition:opacity .2s ease}
-    .crucial-modal.open{opacity:1;pointer-events:auto}
-    .crucial-modal-card{position:relative;width:min(100%,360px);max-height:calc(100vh - 32px);overflow-y:auto;padding:20px 16px 18px;border-radius:24px;background:#fff;box-shadow:0 24px 60px rgba(0,0,0,.35);text-align:center;scrollbar-width:none}
-    .crucial-modal-card::-webkit-scrollbar{display:none}
-    .modal-close-btn{position:absolute;top:12px;right:12px;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:0;background:#eef3f4;color:#4b5e62;font-size:16px;font-weight:700;cursor:pointer;transition:background .15s ease}
-    .modal-close-btn:hover{background:#d8e5e7;color:#111}
-    .crucial-badge{display:inline-block;padding:4px 10px;border-radius:99px;background:#ffefe5;color:#c2410c;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-top:2px}
-    .crucial-modal h3{margin-top:8px;font-size:20px;font-weight:800;letter-spacing:-.03em;color:#111}
-    .crucial-modal-sub{margin:6px auto 10px;font-size:13px;line-height:1.4;color:#596b70;max-width:300px}
-    .crucial-modal-sub strong{color:var(--teal);font-weight:800}
-    .modal-phone-wrap{position:relative;display:inline-block;max-width:215px;width:100%;margin:0 auto;border-radius:14px;overflow:hidden;border:2px solid var(--teal);box-shadow:0 8px 24px rgba(0,119,130,.18)}
-    .modal-phone-img{display:block;width:100%;height:auto}
-    .modal-age-highlight{position:absolute;left:3.3%;top:69.35%;width:44.7%;height:6.45%;border:2px solid #00ce78;border-radius:99px;box-shadow:0 0 0 2px rgba(0,206,120,.4),0 0 14px rgba(0,206,120,.7);pointer-events:none;animation:pulse-ring 1.8s infinite}
-    .modal-highlight-tag{position:absolute;top:-18px;left:50%;transform:translateX(-50%);background:#00ce78;color:#05241b;font-size:8.5px;font-weight:800;padding:2px 6px;border-radius:4px;letter-spacing:.06em;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.3)}
-    .modal-callout{margin:10px auto 12px;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:#e7f4f4;border:1px solid var(--teal);color:var(--teal);font-size:11.5px;font-weight:800}
-    .modal-continue-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:15px 18px;border:0;border-radius:99px;background:var(--teal);color:#fff;font-size:15px;font-weight:800;letter-spacing:-.01em;box-shadow:0 6px 20px rgba(0,119,130,.25);cursor:pointer;transition:transform .1s ease,background .15s ease}
-    .modal-continue-btn:active{transform:scale(.98)}
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { min-height: 100%; -webkit-text-size-adjust: 100%; }
+    body {
+      color: #fff;
+      background: var(--ink);
+      font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    button { font: inherit; }
+    .page { min-height: 100vh; position: relative; isolation: isolate; overflow: hidden; }
+    .page::before {
+      content: ""; position: absolute; inset: 0; z-index: -2; pointer-events: none;
+      background: radial-gradient(circle at 50% -8%, rgba(255,209,0,.18), transparent 34%),
+        linear-gradient(rgba(255,255,255,.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.02) 1px, transparent 1px);
+      background-size: auto, 34px 34px, 34px 34px;
+      mask-image: linear-gradient(to bottom, black, transparent 78%);
+    }
+    .blob { position: absolute; z-index: -1; border-radius: 999px; filter: blur(1px); pointer-events: none; opacity: .8; }
+    .blob-one { width: 180px; height: 180px; right: -90px; top: 145px; background: var(--green); opacity: .08; }
+    .blob-two { width: 130px; height: 130px; left: -74px; top: 510px; border: 1px solid rgba(255,209,0,.20); transform: rotate(19deg); }
+    .top-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 20px; border-bottom: 1px solid var(--line); background: rgba(10,8,0,.82); backdrop-filter: blur(14px); position: sticky; top: 0; z-index: 20; }
+    .brand { display: flex; align-items: center; gap: 9px; min-width: 0; }
+    .brand img { height: 26px; width: 26px; object-fit: contain; border-radius: 6px; }
+    .brand-name { font-size: 15px; font-weight: 800; letter-spacing: -.02em; white-space: nowrap; }
+    .timer { display: flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: rgba(255,255,255,.06); border-radius: 999px; padding: 7px 10px; color: var(--muted); font-size: 11px; white-space: nowrap; }
+    .timer strong { color: #fff; font-variant-numeric: tabular-nums; }
+    main { max-width: 520px; margin: 0 auto; padding: 38px 20px 150px; }
+    .hero { text-align: center; }
+    .logo-pair { display: flex; align-items: center; justify-content: center; gap: 14px; margin-bottom: 22px; }
+    .logo-pair .cash-logo { height: 70px; width: 70px; border-radius: 20px; object-fit: cover; box-shadow: 0 0 0 5px rgba(255,209,0,.12), 0 12px 26px rgba(0,0,0,.35); }
+    .logo-pair .playful-logo { width: 70px; height: 70px; border-radius: 20px; object-fit: cover; box-shadow: 0 0 0 5px rgba(255,255,255,.06), 0 12px 26px rgba(0,0,0,.35); }
+    .plus { color: var(--green); font-size: 22px; font-weight: 900; }
+    .eyebrow { color: var(--green); font-size: 11px; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 11px; }
+    h1 { font-size: clamp(34px, 9vw, 50px); line-height: .98; letter-spacing: -.065em; font-weight: 950; }
+    h1 em { color: var(--green); font-style: normal; }
+    .lede { max-width: 395px; margin: 18px auto 0; color: var(--muted); font-size: 15px; line-height: 1.55; }
+    .offer { position: relative; margin: 30px auto 0; overflow: hidden; display: flex; align-items: center; gap: 14px; padding: 18px; border: 1px solid rgba(255,209,0,.35); border-radius: 24px; background: linear-gradient(125deg, rgba(255,209,0,.12), rgba(255,209,0,.025) 60%, rgba(255,255,255,.03)); box-shadow: 0 18px 48px rgba(0,0,0,.22); text-align: left; }
+    .offer::after { content: ""; position: absolute; width: 160px; height: 160px; top: -100px; right: -60px; border: 1px solid rgba(255,209,0,.18); border-radius: 50%; }
+    .offer-icon { width: 62px; height: 62px; border-radius: 17px; overflow: hidden; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .offer-icon img { width: 100%; height: 100%; object-fit: cover; }
+    .offer-copy { min-width: 0; flex: 1; }
+    .offer-label { color: var(--green); font-size: 10px; font-weight: 900; text-transform: uppercase; letter-spacing: .16em; margin-bottom: 5px; }
+    .offer-title { font-size: 17px; font-weight: 850; letter-spacing: -.02em; }
+    .offer-sub { margin-top: 3px; color: var(--muted); font-size: 12px; }
+    .amount { position: relative; z-index: 1; text-align: right; flex-shrink: 0; }
+    .amount strong { display: block; color: var(--green); font-size: 25px; letter-spacing: -.06em; }
+    .amount span { color: rgba(255,255,255,.44); font-size: 9px; font-weight: 800; letter-spacing: .12em; }
+    .section-kicker { margin: 28px 0 16px; color: rgba(255,255,255,.35); font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    .steps { margin-top: 0; text-align: left; }
+    .step { display: flex; gap: 16px; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,.06); }
+    .step:last-child { border-bottom: 0; }
+    .step-number { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; flex-shrink: 0; border: 1px solid rgba(255,209,0,.25); border-radius: 12px; color: var(--green); background: rgba(255,209,0,.10); font-size: 16px; font-weight: 800; }
+    .step h2 { color: #fff; font-size: 15px; line-height: 1.25; letter-spacing: -.02em; }
+    .step p { margin-top: 4px; color: rgba(255,255,255,.45); font-size: 13px; line-height: 1.5; }
+    .step-note { display: inline-block; margin-top: 6px; padding: 2px 8px; border-radius: 6px; color: var(--green); background: rgba(255,209,0,.12); font-size: 11px; font-weight: 700; line-height: 1.25; }
+    .proof { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 25px 0 0; color: rgba(255,255,255,.46); font-size: 12px; }
+    .stars { color: var(--green); letter-spacing: 2px; font-size: 15px; }
+    .stories { margin-top: 42px; }
+    .stories .section-kicker { margin: 0 0 10px; color: var(--green); }
+    .stories-title { margin-bottom: 20px; color: #fff; font-size: clamp(30px, 8vw, 42px); line-height: .98; letter-spacing: -.06em; font-weight: 950; }
+    .story-list { display: grid; gap: 13px; }
+    .story-card { padding: 20px; border: 1px solid rgba(255,255,255,.10); border-radius: 22px; background: rgba(26,21,0,.90); box-shadow: 0 10px 28px rgba(0,0,0,.16); }
+    .story-head { display: flex; align-items: center; gap: 11px; }
+    .story-avatar { display: flex; align-items: center; justify-content: center; width: 43px; height: 43px; flex-shrink: 0; border: 1px solid rgba(255,209,0,.35); border-radius: 50%; color: var(--green); background: rgba(255,209,0,.08); font-size: 13px; font-weight: 950; }
+    .story-name { color: #fff; font-size: 15px; font-weight: 850; }
+    .story-tier { margin-top: 3px; color: var(--muted); font-size: 11px; }
+    .story-stars { margin-left: auto; color: #ffc247; font-size: 13px; letter-spacing: 1px; white-space: nowrap; }
+    .story-quote { margin-top: 16px; color: rgba(255,255,255,.62); font-size: 14px; line-height: 1.5; }
+    .cta-wrap { position: fixed; z-index: 15; right: 0; bottom: 0; left: 0; padding: 14px 20px 22px; background: linear-gradient(to top, var(--ink) 62%, transparent); pointer-events: none; }
+    .cta { display: flex; align-items: center; justify-content: center; gap: 9px; max-width: 480px; width: 100%; margin: 0 auto; padding: 19px 22px; border: 0; border-radius: 17px; color: #000; background: var(--green); box-shadow: 0 0 35px rgba(255,209,0,.30); cursor: pointer; font-size: 17px; font-weight: 950; letter-spacing: -.02em; pointer-events: auto; transition: transform .15s, filter .15s; text-decoration: none; }
+    .cta:hover { filter: brightness(1.07); }
+    .cta:active { transform: scale(.98); }
+    .notif-zone { position: fixed; z-index: 30; top: 70px; left: 50%; width: min(calc(100% - 40px), 360px); transform: translateX(-50%); pointer-events: none; }
+    .toast { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; padding: 11px 13px; border: 1px solid rgba(255,255,255,.10); border-radius: 15px; background: rgba(26,21,0,.95); box-shadow: 0 10px 34px rgba(0,0,0,.42); backdrop-filter: blur(15px); animation: toast-in .4s cubic-bezier(.16,1,.3,1) both; }
+    .toast.out { animation: toast-out .28s ease forwards; }
+    .toast .toast-icon { width: 34px; height: 34px; border-radius: 10px; overflow: hidden; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .toast .toast-icon img { width: 100%; height: 100%; object-fit: cover; }
+    .toast strong { display: block; font-size: 12px; }
+    .toast span { display: block; margin-top: 2px; color: var(--muted); font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    @keyframes toast-in { from { opacity: 0; transform: translateY(-18px) scale(.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    @keyframes toast-out { to { opacity: 0; transform: translateY(-10px) scale(.96); } }
+    @media (max-width: 380px) { .top-bar { padding-inline: 14px; } .timer { font-size: 10px; padding-inline: 8px; } main { padding-inline: 16px; } .offer { padding: 15px; gap: 10px; } .amount strong { font-size: 21px; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
   </style>
 </head>
 <body>
-  <main>
-    <section class="hero-card" aria-labelledby="hero-title">
-      <div class="brand-pair"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2u7y8FjcJXIiQvmNpfP3klFA07JeqWJA87kwRPe3UrQ&s=10" alt="Interac e-Transfer icon"><b>×</b><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGYiUfGrxi1JpOcmSDqw6MxNWfTi-4OjBtxcpmGAe1yxvzMuY9omK7No2z&s=10" alt="Freecash icon"></div>
-      <div class="eyebrow">Interac e-Transfer × Freecash</div>
-      <h1 id="hero-title">Earn up to $500<br>via Interac e-Transfer</h1>
-      <p class="unlock-line">Complete app offers on Freecash and cash out directly via Interac e-Transfer.</p>
-      <div class="card-stats"><div><strong>$2.4M+</strong><span>Rewarded</span></div><div><strong>18K+</strong><span>Cashed out today</span></div><div><strong>1–4 apps</strong><span>To unlock</span></div></div>
-    </section>
-    <section class="quiz" id="quiz" aria-live="polite">
-      <div id="quiz-screen"><div class="quiz-meta"><span id="quiz-count">Question 1 of 3</span><span id="quiz-percent">33%</span></div><div class="progress"><div class="progress-fill" id="progress-fill"></div></div><h2 id="quiz-title"></h2><p class="quiz-sub" id="quiz-sub"></p><p class="quiz-context" id="quiz-context" hidden></p><div class="options" id="options"></div></div>
-      <div id="final-screen" hidden>
-        <div class="final-top"><div class="brand-pair"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2u7y8FjcJXIiQvmNpfP3klFA07JeqWJA87kwRPe3UrQ&s=10" alt="Interac e-Transfer"><b>×</b><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGYiUfGrxi1JpOcmSDqw6MxNWfTi-4OjBtxcpmGAe1yxvzMuY9omK7No2z&s=10" alt="Freecash"></div><h2>Earn up to <em id="picked-hero">$500</em><br>via Interac e-Transfer</h2><p>Complete an eligible Freecash app offer and cash out your earnings directly via Interac e-Transfer.</p></div>
-        <div class="final-offer" aria-label="Interac e-Transfer offer details"><div class="final-offer-main"><div class="final-offer-logo"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGYiUfGrxi1JpOcmSDqw6MxNWfTi-4OjBtxcpmGAe1yxvzMuY9omK7No2z&s=10" alt="Freecash"><span><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2u7y8FjcJXIiQvmNpfP3klFA07JeqWJA87kwRPe3UrQ&s=10" alt="Interac"></span></div><div class="final-offer-copy"><span>INTERAC E-TRANSFER × FREECASH</span><strong id="picked-haul-title">Your reward ($500)</strong><p>Select 21+ (21–29) · complete 1+ app deals</p></div><div class="final-offer-amount"><strong id="picked-amount">$500</strong><span>YOUR GOAL</span></div></div><div class="reserve-bar"><strong>Reserved</strong> for: <span class="reserve-time" id="reserve-time">10:00</span><span class="reserve-track"><span class="reserve-fill" id="reserve-fill"></span></span></div></div>
-        <div class="final-guide">
-          <span class="guide-badge">✓ <span id="picked-badge">$500</span> reward reserved</span>
-          <h2 class="guide-title">Unlock in 3 simple steps</h2>
-          <p class="result-echo" id="result-echo" style="margin:0 0 14px;text-align:left;font-size:14px;font-weight:700;color:var(--teal)"></p>
-          <div class="steps">
-            <div class="step highlight-step"><span class="step-icon-wrap"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGYiUfGrxi1JpOcmSDqw6MxNWfTi-4OjBtxcpmGAe1yxvzMuY9omK7No2z&s=10" alt="Freecash"></span><div class="step-copy"><h3>1. Sign up &amp; select 21+</h3><p>Create your free account. When prompted for your age, <strong>you must choose the 21+ option (shown as &ldquo;21 &ndash; 29&rdquo; in the app)</strong> to qualify for the full rewards catalog.</p><div class="method-chips"><span class="method-chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/apple.svg" alt="" aria-hidden="true">Apple ID</span><span class="method-chip"><img src="https://developers.google.com/identity/images/g-logo.png" alt="" aria-hidden="true">Google</span><span class="method-chip">✉ Email</span><span class="method-chip"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2u7y8FjcJXIiQvmNpfP3klFA07JeqWJA87kwRPe3UrQ&s=10" alt="" aria-hidden="true">Interac e-Transfer</span></div><span class="step-tip warning">⚠️ Must choose 21–29 on signup screen to qualify</span></div><span class="step-number">1</span></div>
-            
-
-
-            <div class="step"><span class="step-icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M10 18.5h4"/></svg></span><div class="step-copy"><h3>2. Install apps &amp; do at least 1 deal</h3><p>Choose an eligible game or app and complete its tasks. <strong>Completing at least 1 deal</strong> is required to activate your reward, and 1–4 apps gets you to your goal.</p><span class="step-tip">⚡ At least 1 completed deal required to qualify</span></div><span class="step-number">2</span></div>
-            <div class="step"><span class="step-icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6 15.5h4"/></svg></span><div class="step-copy"><h3>3. Cash out via Interac e-Transfer</h3><p>After deal verification, cash out directly via Interac e-Transfer. Funds go straight to your bank account.</p><span class="step-tip">💸 <span id="picked-tip-amount">$500</span> goal ready after deal completion</span></div><span class="step-number">3</span></div>
-          </div>
-          <button class="featured-offer" id="featured-cta" type="button"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGYiUfGrxi1JpOcmSDqw6MxNWfTi-4OjBtxcpmGAe1yxvzMuY9omK7No2z&s=10" alt=""><span class="featured-offer-copy"><span>YOUR NEXT STEP</span><strong>Sign Up &amp; Get Your e-Transfer</strong><small>Select 21–29 during signup, complete 1+ app deals, cash out via Interac e-Transfer.</small></span><span class="featured-offer-arrow" aria-hidden="true">›</span></button>
-          <div class="verify"><strong>The important bit</strong><p>You must select 21+ (choose <strong>21 – 29</strong> on the signup screen) and complete at least 1 sponsor app deal to qualify for the full rewards catalog. Cash out via Interac e-Transfer once your offer is approved.</p></div>
-          <div class="trust-strip"><div><strong>21+</strong><span>Required age</span></div><div><strong>1 deal</strong><span>Minimum</span></div><div><strong>$0</strong><span>To join</span></div></div>
-        </div>
+  <div class="page">
+    <div class="blob blob-one"></div><div class="blob blob-two"></div>
+    <div class="top-bar">
+      <div class="brand">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2u7y8FjcJXIiQvmNpfP3klFA07JeqWJA87kwRPe3UrQ&s=10" alt="Interac" />
+        <div class="brand-name">Interac e-Transfer</div>
       </div>
-    </section>
-    <section class="community">
-      <h2>What our community says</h2><p class="comments-note">Illustrative comments about earning via Interac e-Transfer with Freecash.</p>
-      <div class="tt-comments">
-      <div class="tt-comments-header">
-        <span class="tt-comments-title">Comments</span>
-        <span class="tt-comments-count">28 threads</span>
-      </div>
-
-      <!-- 1. skepticism → proof -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#e44d26">J</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">leah.fits</div>
-            <div class="tt-text">nah why did this genuinely work 😭 finished an app offer on Freecash and the Interac e-Transfer actually hit my account</div>
-            <img class="tt-proof-img" src="comment-images/comment-01.jpg" alt="">
-            <div class="tt-meta"><span class="tt-time">3d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 3.2k</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#7c3aed">M</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">mia_plays22</div>
-                  <div class="tt-text">how long did the e-Transfer take?? im halfway through my first app offer rn</div>
-                  <div class="tt-meta"><span class="tt-time">3d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 89</span></div>
-                </div>
-              </div>
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#e44d26">J</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">leah.fits</div>
-                  <div class="tt-text">like 2 hours? did the app tasks on the bus lol</div>
-                  <div class="tt-meta"><span class="tt-time">3d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 203</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 2. skepticism → tried it -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#0891b2">L</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">noa.wardrobe</div>
-            <div class="tt-text">was calling this fake last week and now my Freecash earnings actually came through as an Interac e-Transfer 💀</div>
-            <img class="tt-proof-img" src="comment-images/comment-02.jpg" alt="">
-            <div class="tt-meta"><span class="tt-time">3d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 2.1k</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#dc2626">K</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">kxng_builds</div>
-                  <div class="tt-text">same energy lol took me ages to actually try it</div>
-                  <div class="tt-meta"><span class="tt-time">3d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 67</span></div>
-                </div>
-              </div>
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#0891b2">L</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">noa.wardrobe</div>
-                  <div class="tt-text">fr the scepticism is real until the e-Transfer hits your bank</div>
-                  <div class="tt-meta"><span class="tt-time">3d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 312</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 3. skeptic single -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#f59e0b">N</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">noobmaster_69</div>
-            <div class="tt-text">my mate got a $40 Interac e-Transfer from one app offer 😭 just started mine on Freecash</div>
-            <div class="tt-meta"><span class="tt-time">2d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 743</span></div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 4. timing question -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#16a34a">S</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">soph.gaming</div>
-            <div class="tt-text">how long after the app task does the Interac e-Transfer come through? mines been pending since yesterday</div>
-            <div class="tt-meta"><span class="tt-time">2d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 456</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 3 replies</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#db2777">A</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">abby.irl</div>
-                  <div class="tt-text">mine took about 4 hours after the app task tracked, then the e-Transfer came same day</div>
-                  <div class="tt-meta"><span class="tt-time">2d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 78</span></div>
-                </div>
-              </div>
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#ea580c">R</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">rx_buildz</div>
-                  <div class="tt-text">same day for me. finished the app offer at lunch and the e-Transfer landed by tea time</div>
-                  <div class="tt-meta"><span class="tt-time">2d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 234</span></div>
-                </div>
-              </div>
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#16a34a">S</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">soph.gaming</div>
-                  <div class="tt-text">UPDATE my app offer tracked 😭😭 Interac e-Transfer is actually coming through</div>
-                  <div class="tt-meta"><span class="tt-time">2d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 489</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 5. timing single -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#6366f1">T</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">tay_gamess</div>
-            <div class="tt-text">did the app task on my lunch break and the Interac e-Transfer came through straight after lol</div>
-            <div class="tt-meta"><span class="tt-time">2d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 612</span></div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 6. timing with reply -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#0d9488">W</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">willgamingyt</div>
-            <div class="tt-text">quick q: does the money come as Interac e-Transfer or what?</div>
-            <div class="tt-meta"><span class="tt-time">2d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 287</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 1 reply</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#8b5cf6">D</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">dani.rails</div>
-                  <div class="tt-text">Interac e-Transfer. cashed out once the app offer was approved, took like 24hrs to hit my bank</div>
-                  <div class="tt-meta"><span class="tt-time">2d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 156</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 7. which games -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#0369a1">C</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">charliebuilds</div>
-            <div class="tt-text">which app offer did everyone do? i want one with clear steps</div>
-            <div class="tt-meta"><span class="tt-time">1d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 534</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 3 replies</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#e44d26">J</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">leah.fits</div>
-                  <div class="tt-text">looked through the app offers and picked one where i understood every task</div>
-                  <div class="tt-meta"><span class="tt-time">1d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 345</span></div>
-                </div>
-              </div>
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#db2777">A</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">abby.irl</div>
-                  <div class="tt-text">reading the offer instructions is slept on fr. saved me missing a step</div>
-                  <div class="tt-meta"><span class="tt-time">1d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 178</span></div>
-                </div>
-              </div>
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#0369a1">C</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">charliebuilds</div>
-                  <div class="tt-text">going with one app offer then cheers 🙌</div>
-                  <div class="tt-meta"><span class="tt-time">1d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 45</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 8. games advice single -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#b91c1c">E</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">ellie.plays</div>
-            <div class="tt-text">one of the app tasks tracked way faster than I expected, literally one session</div>
-            <div class="tt-meta"><span class="tt-time">1d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 398</span></div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 9. games with img reply -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#ca8a04">H</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">harryxxgaming</div>
-            <div class="tt-text">for anyone wondering: yes u need to finish the app offer, not just download the app</div>
-            <div class="tt-meta"><span class="tt-time">1d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 1.9k</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#059669">G</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">gemma.irl</div>
-                  <div class="tt-text">^ this. i just installed an app and wondered why nothing was showing 😂 had to do the tasks</div>
-                  <div class="tt-meta"><span class="tt-time">1d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 145</span></div>
-                </div>
-              </div>
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#ca8a04">H</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">harryxxgaming</div>
-                  <div class="tt-text">exactly lol finish what the Freecash offer actually says</div>
-                  <img class="tt-proof-img" src="comment-images/comment-03.jpg" alt="">
-                  <div class="tt-meta"><span class="tt-time">1d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 267</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 10. celebration -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#9333ea">F</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">freya_cash</div>
-            <div class="tt-text">MY APP OFFER GOT APPROVED 😭😭 Interac e-Transfer pending already</div>
-            <div class="tt-meta"><span class="tt-time">23h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 2.8k</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#d946ef">P</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">phoebe_plays</div>
-                  <div class="tt-text">brb checking mine after seeing this 😂</div>
-                  <div class="tt-meta"><span class="tt-time">23h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 89</span></div>
-                </div>
-              </div>
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#9333ea">F</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">freya_cash</div>
-                  <div class="tt-text">did urs get approved too??</div>
-                  <div class="tt-meta"><span class="tt-time">22h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 34</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 11. proof with img -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#4f46e5">O</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">oli_master99</div>
-            <div class="tt-text">showing my group chat this thread rn like SEE i told you lot you can get Interac e-Transfers from Freecash</div>
-            <img class="tt-proof-img" src="comment-images/comment-04.jpg" alt="">
-            <div class="tt-meta"><span class="tt-time">23h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 1.4k</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 1 reply</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#be185d">I</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">izzy.builds</div>
-                  <div class="tt-text">haha everyones signing up now innit</div>
-                  <div class="tt-meta"><span class="tt-time">22h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 98</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 12. celebration single -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#0284c7">Z</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">zack_cash</div>
-            <div class="tt-text">genuinely emotional over getting paid to test apps 😭 easiest money i've made</div>
-            <div class="tt-meta"><span class="tt-time">18h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 876</span></div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 13. telling friends -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#dc2626">K</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">kxng_builds</div>
-            <div class="tt-text">sent this to the groupchat and now everyones comparing their Interac e-Transfers 💀</div>
-            <div class="tt-meta"><span class="tt-time">18h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 1.1k</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#7c3aed">M</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">mia_plays22</div>
-                  <div class="tt-text">same here lol we're all getting different e-Transfer amounts 😂</div>
-                  <div class="tt-meta"><span class="tt-time">18h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 234</span></div>
-                </div>
-              </div>
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#dc2626">K</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">kxng_builds</div>
-                  <div class="tt-text">3 of them already got their e-Transfers, I'm still reading the terms 😂</div>
-                  <div class="tt-meta"><span class="tt-time">14h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 412</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 14. told family -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#ea580c">R</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">rx_buildz</div>
-            <div class="tt-text">my little sister saw my Interac e-Transfer come through and wanted to try, but she is under 18</div>
-            <div class="tt-meta"><span class="tt-time">14h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 956</span></div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 15. family with img reply -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#059669">G</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">gemma.irl</div>
-            <div class="tt-text">yeah this route is 18+, tell her to wait and use her real age for the e-Transfer</div>
-            <div class="tt-meta"><span class="tt-time">14h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 567</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 1 reply</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#6366f1">T</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">tay_gamess</div>
-                  <div class="tt-text">my mum asked why I was so excited over my phone checking for the e-Transfer 😭</div>
-                  <div class="tt-meta"><span class="tt-time">14h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 321</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 16. spent the money -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#d946ef">P</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">phoebe_plays</div>
-            <div class="tt-text">first Interac e-Transfer is going straight to new trainers 💀 been wanting them for weeks</div>
-            <div class="tt-meta"><span class="tt-time">8h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 1.6k</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#b91c1c">E</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">ellie.plays</div>
-                  <div class="tt-text">TRAINERS omg ur so lucky</div>
-                  <div class="tt-meta"><span class="tt-time">8h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 156</span></div>
-                </div>
-              </div>
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#d946ef">P</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">phoebe_plays</div>
-                  <div class="tt-text">exactly!! it was still in my favourites</div>
-                  <div class="tt-meta"><span class="tt-time">7h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 89</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 17. spending single -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#8b5cf6">D</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">dani.rails</div>
-            <div class="tt-text">putting my Interac e-Transfer towards whatever i want, this is actually mad</div>
-            <div class="tt-meta"><span class="tt-time">8h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 723</span></div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 18. spending with img -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#be185d">I</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">izzy.builds</div>
-            <div class="tt-text">just found another high-paying app offer 😭 more e-Transfers incoming</div>
-            <div class="tt-meta"><span class="tt-time">5h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 445</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#0284c7">Z</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">zack_cash</div>
-                  <div class="tt-text">getting Interac e-Transfers through Freecash is so worth looking into, good shout</div>
-                  <div class="tt-meta"><span class="tt-time">5h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 56</span></div>
-                </div>
-              </div>
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#be185d">I</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">izzy.builds</div>
-                  <div class="tt-text">legit free money 😂</div>
-                  <img class="tt-proof-img" src="comment-images/comment-05.jpg" alt="">
-                  <div class="tt-meta"><span class="tt-time">4h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 178</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 19. comparison to buying -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#ea580c">R</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">rx_buildz</div>
-            <div class="tt-text">bro i been needing extra cash for ages and ur telling me i can get an Interac e-Transfer from 1 app offer 💀</div>
-            <div class="tt-meta"><span class="tt-time">5h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 2.3k</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#f59e0b">N</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">noobmaster_69</div>
-            <div class="tt-text">i counted the steps too 😭 gotta actually finish the app tasks though</div>
-                  <div class="tt-meta"><span class="tt-time">5h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 289</span></div>
-                </div>
-              </div>
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#ea580c">R</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">rx_buildz</div>
-                  <div class="tt-text">my dad is gonna be happy i stopped asking him for money lmao</div>
-                  <div class="tt-meta"><span class="tt-time">5h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 445</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 20. comparison single -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#0d9488">W</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">willgamingyt</div>
-            <div class="tt-text">i used to have no extra cash at all. Interac e-Transfers from Freecash changed everything 😂</div>
-            <div class="tt-meta"><span class="tt-time">5h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 678</span></div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 21. comparison with img reply -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#0369a1">C</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">charliebuilds</div>
-            <div class="tt-text">the fact i get an actual Interac e-Transfer not random points is mad</div>
-            <div class="tt-meta"><span class="tt-time">2h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 345</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 1 reply</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#ca8a04">H</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">harryxxgaming</div>
-                  <div class="tt-text">getting an actual e-Transfer to my bank is what sold me, none of that points or voucher confusion</div>
-                  <img class="tt-proof-img" src="comment-images/comment-06.jpg" alt="">
-                  <div class="tt-meta"><span class="tt-time">2h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 198</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 22. practical: mobile -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#b91c1c">E</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">ellie.plays</div>
-            <div class="tt-text">does this work on iphone? or is it android only</div>
-            <div class="tt-meta"><span class="tt-time">2h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 234</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#16a34a">S</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">soph.gaming</div>
-                  <div class="tt-text">check the app offer first — some are device specific</div>
-                  <div class="tt-meta"><span class="tt-time">2h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 123</span></div>
-                </div>
-              </div>
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#9333ea">F</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">freya_cash</div>
-                  <div class="tt-text">android here, found eligible offers. just read the requirements</div>
-                  <div class="tt-meta"><span class="tt-time">2h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 87</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 23. practical: uk -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#4f46e5">O</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">oli_master99</div>
-            <div class="tt-text">is this canada only? my cousin in australia was asking</div>
-            <div class="tt-meta"><span class="tt-time">2h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 201</span></div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 24. practical: age -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#db2777">A</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">abby.irl</div>
-            <div class="tt-text">do u need to be a certain age for this? asking for my younger sister</div>
-            <div class="tt-meta"><span class="tt-time">47m ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 178</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 1 reply</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#ca8a04">H</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">harryxxgaming</div>
-                  <div class="tt-text">yep 18+ for this route, and you have to select your real age</div>
-                  <div class="tt-meta"><span class="tt-time">45m ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 56</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 25. update thread -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#7c3aed">M</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">mia_plays22</div>
-            <div class="tt-text">update: finished the app task yesterday but it's still pending… will update again</div>
-            <div class="tt-meta"><span class="tt-time">14h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 567</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#e44d26">J</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">leah.fits</div>
-                  <div class="tt-text">give it a bit, mine took overnight to track</div>
-                  <div class="tt-meta"><span class="tt-time">14h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 78</span></div>
-                </div>
-              </div>
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#7c3aed">M</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">mia_plays22</div>
-                  <div class="tt-text">UPDATE 2: IT TRACKED 😭😭 money is actually coming through</div>
-                  <img class="tt-proof-img" src="comment-images/comment-07.jpg" alt="">
-                  <div class="tt-meta"><span class="tt-time">8h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 456</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 26. update with img -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#059669">G</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">gemma.irl</div>
-            <div class="tt-text">when the Freecash app offer got approved and the Interac e-Transfer showed up 😭😭</div>
-            <img class="tt-proof-img" src="comment-images/comment-08.jpg" alt="">
-            <div class="tt-meta"><span class="tt-time">5h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 1.3k</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#0891b2">L</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">noa.wardrobe</div>
-                  <div class="tt-text">this was me fr, woke the whole house up checking for the e-Transfer</div>
-                  <div class="tt-meta"><span class="tt-time">5h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 123</span></div>
-                </div>
-              </div>
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#059669">G</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">gemma.irl</div>
-                  <div class="tt-text">the disbelief lasted until the status changed 😂</div>
-                  <div class="tt-meta"><span class="tt-time">4h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 234</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 27. update with img reply -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#6366f1">T</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">tay_gamess</div>
-            <div class="tt-text">day 2 update: the Interac e-Transfer is still in my account lol was half expecting it to disappear</div>
-            <div class="tt-meta"><span class="tt-time">2h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 445</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 1 reply</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#dc2626">K</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">kxng_builds</div>
-                  <div class="tt-text">lmao same i keep checking my bank for the e-Transfer 😂</div>
-                  <img class="tt-proof-img" src="comment-images/comment-09.jpg" alt="">
-                  <div class="tt-meta"><span class="tt-time">2h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 198</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="tt-divider"></div>
-
-      <!-- 28. someone new starting -->
-      <div class="tt-thread">
-        <div class="tt-msg">
-          <div class="tt-pfp" style="background:#d946ef">P</div>
-          <div class="tt-msg-body">
-            <div class="tt-user">phoebe_plays</div>
-            <div class="tt-text">right starting an app offer rn after reading this entire thread, wish me luck 🤞</div>
-            <div class="tt-meta"><span class="tt-time">47m ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 312</span></div>
-            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 3 replies</button>
-            <div class="tt-replies">
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#e44d26">J</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">leah.fits</div>
-                  <div class="tt-text">read the app instructions first trust me</div>
-                  <div class="tt-meta"><span class="tt-time">43m ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 67</span></div>
-                </div>
-              </div>
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#0891b2">L</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">noa.wardrobe</div>
-                  <div class="tt-text">good luck!! come back and update us 😭</div>
-                  <div class="tt-meta"><span class="tt-time">40m ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 45</span></div>
-                </div>
-              </div>
-              <div class="tt-msg reply">
-                <div class="tt-pfp" style="background:#16a34a">S</div>
-                <div class="tt-msg-body">
-                  <div class="tt-user">soph.gaming</div>
-                  <div class="tt-text">one of us one of us 😂 ull be checking your balance every 5 mins</div>
-                  <img class="tt-proof-img" src="comment-images/comment-10.jpg" alt="">
-                  <div class="tt-meta"><span class="tt-time">35m ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 189</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
+      <div class="timer" aria-label="Bonus countdown">◷ <span>Offer ends</span> <strong id="countdown">30:00</strong></div>
     </div>
-    </section>
 
-    <section class="community" aria-label="Common questions"><h2>Good to know</h2><div class="faq"><h3>How do I get paid?</h3><p>Freecash pays you for completing eligible app offers. Cash out directly via Interac e-Transfer to your Canadian bank account.</p></div><div class="faq"><h3>Do I need to install an app?</h3><p>Yes. Choose at least 1 app offer on Freecash and complete the requirements shown there.</p></div><div class="faq"><h3>Who qualifies?</h3><p>You must select 21+ (choose <strong>21 – 29</strong> on Freecash) during signup and complete at least 1 sponsor app deal. Available in Canada with Interac e-Transfer.</p></div></section>
-  </main>
-  <button class="cta" id="cta" type="button" hidden>Get Your Interac e-Transfer</button>
-  
-    <div class="crucial-modal" id="crucial-modal" role="dialog" aria-modal="true" aria-labelledby="modal-crucial-title" hidden>
-    <div class="crucial-modal-card">
-      <button class="modal-close-btn" id="modal-close-btn" type="button" aria-label="Close">✕</button>
-      <span class="crucial-badge">Crucial Step</span>
-      <h3 id="modal-crucial-title">Select &ldquo;21 &ndash; 29&rdquo; on Freecash</h3>
-      <p class="crucial-modal-sub">When this screen appears during signup, tap the <strong>21 &ndash; 29</strong> option to qualify for the full rewards catalog.</p>
-      <div class="modal-phone-wrap">
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGYiUfGrxi1JpOcmSDqw6MxNWfTi-4OjBtxcpmGAe1yxvzMuY9omK7No2z&s=10" alt="Select 21-29 on Freecash signup" class="modal-phone-img">
-        <div class="modal-age-highlight" aria-hidden="true">
-          <span class="modal-highlight-tag">TAP 21 &ndash; 29 HERE</span>
+    <div class="notif-zone" id="notifZone" aria-live="polite"></div>
+    <main>
+      <section class="hero">
+        <div class="logo-pair">
+          <img class="cash-logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2u7y8FjcJXIiQvmNpfP3klFA07JeqWJA87kwRPe3UrQ&s=10" alt="Interac e-Transfer" />
+          <span class="plus">×</span>
+          <img class="playful-logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGYiUfGrxi1JpOcmSDqw6MxNWfTi-4OjBtxcpmGAe1yxvzMuY9omK7No2z&s=10" alt="Freecash" />
         </div>
-      </div>
-      <div class="modal-callout">
-        <span>👉 Must select <strong>21 &ndash; 29</strong> to qualify</span>
-      </div>
-      <button class="modal-continue-btn" id="modal-continue-btn" type="button">Got It — Get My e-Transfer <span aria-hidden="true">→</span></button>
-    </div>
+        <div class="eyebrow">Cash out via e-Transfer</div>
+        <h1>Get <em>$500</em><br />Via e-Transfer</h1>
+        <p class="lede">Complete app offers on Freecash, then cash out up to $500 straight to your bank via Interac e-Transfer.</p>
+      </section>
+
+      <section class="offer" aria-label="e-Transfer payout offer">
+        <div class="offer-icon"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2u7y8FjcJXIiQvmNpfP3klFA07JeqWJA87kwRPe3UrQ&s=10" alt="Interac e-Transfer" /></div>
+        <div class="offer-copy"><div class="offer-label">Limited spots left</div><div class="offer-title">Interac e-Transfer payout</div><div class="offer-sub">Unlock with 1–4 Freecash app offers</div></div>
+        <div class="amount"><strong>$500</strong><span>MAX REWARD</span></div>
+      </section>
+
+      <div class="section-kicker">Here's how it works — 3 steps</div>
+      <section class="steps">
+        <div class="step"><span class="step-number">1</span><div><h2>Sign up on Freecash</h2><p>Free for iOS &amp; Android. Create an account and select 21+ (21–29) during signup.</p><span class="step-note">✓ Always free · Select 21–29</span></div></div>
+        <div class="step"><span class="step-number">2</span><div><h2>Complete 1–4 app offers</h2><p>Install eligible apps and finish the tasks. This unlocks your e-Transfer reward.</p><span class="step-note">⚡ Most finish in a few minutes</span></div></div>
+        <div class="step"><span class="step-number">3</span><div><h2>Get paid via Interac e-Transfer</h2><p>Cash out your earnings straight to your bank account via Interac e-Transfer. Fast, secure, Canadian.</p><span class="step-note">💸 Up to $500 sent to your bank</span></div></div>
+      </section>
+      <div class="proof"><span class="stars">★★★★★</span><span>4.8 from 50,000+ Canadians</span></div>
+      <section class="stories" aria-labelledby="stories-title">
+        <div class="section-kicker">Member stories</div>
+        <h2 class="stories-title" id="stories-title">What Canadians<br />are saying</h2>
+        <div class="story-list">
+          <article class="story-card"><div class="story-head"><div class="story-avatar">MR</div><div><div class="story-name">Maya R.</div><div class="story-tier">Toronto, ON</div></div><div class="story-stars">★★★★★</div></div><p class="story-quote">"Got my e-Transfer the same day. $420 straight to my bank, no issues."</p></article>
+          <article class="story-card"><div class="story-head"><div class="story-avatar">JT</div><div><div class="story-name">Jordan T.</div><div class="story-tier">Vancouver, BC</div></div><div class="story-stars">★★★★★</div></div><p class="story-quote">"Interac e-Transfer hit my account in minutes. Way faster than I expected."</p></article>
+          <article class="story-card"><div class="story-head"><div class="story-avatar">SL</div><div><div class="story-name">Sophia L.</div><div class="story-tier">Calgary, AB</div></div><div class="story-stars">★★★★★</div></div><p class="story-quote">"Actually legit. Did 2 app offers on Freecash and cashed out via e-Transfer. No cap."</p></article>
+        </div>
+      </section>
+    </main>
+
+    <div class="cta-wrap"><a class="cta" id="ctaBtn" href="https://www.haulbonus.com/click">Get My $500 e-Transfer <span aria-hidden="true">→</span></a></div>
   </div>
-  <footer>Independent Freecash referral page. Not affiliated with or endorsed by Freecash or Interac Corp. Offer availability, tracking and earnings vary. Interac e-Transfer is a trademark of Interac Corp. The countdown shows this page session; it does not hold a payout. Referral links may compensate this site. Comments are illustrative.</footer>
   <script>
-    const questions=[
-      {
-        title:'What would you spend your Interac e-Transfer on?',
-        sub:'Tell us what you would do with your e-Transfer reward.',
-        options:['Shopping & clothes','Bills & savings','Tech & gadgets','Food & going out','Save it for later']
-      },
-      {
-        title:'Can you install 1–4 sponsor apps?',
-        sub:'This is what unlocks your reward.',
-        context:'Sponsors fund your reward. Deals are free mobile app or game installs on Freecash, and rewards unlock after each app task is completed.',
-        recommended:0,
-        options:["Yes, I'll install my apps today",'I can install them this week','I need to read the steps first']
-      },
-      {
-        title:'What Interac e-Transfer amount would you like to work towards?',
-        sub:'Select your e-Transfer goal based on estimated app deals.',
-        options:['$150 (~1 app install)','$250 (~2 app installs)','$350 (~3 app installs)','$500 (~4 app installs)']
-      }
+    const INTERAC_LOGO = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2u7y8FjcJXIiQvmNpfP3klFA07JeqWJA87kwRPe3UrQ&s=10';
+    const notices = [
+      ['Ava R.', 'e-Transfer sent — $120', '+$120'],
+      ['Noah M.', 'Completed a Freecash app offer', '+$45.50'],
+      ['Mia K.', 'e-Transfer reward unlocked', '+$85.00'],
+      ['Leo T.', 'Cashed out via Interac', '+$240.25'],
+      ['Sara L.', 'e-Transfer received instantly', '+$75.00']
     ];
-    let questionIndex=0;const answers=[];const cta=document.getElementById('cta');let reservationEndsAt=0;let reservationTimer;
-    function updateReservation(){const remaining=Math.max(0,Math.ceil((reservationEndsAt-Date.now())/1000));document.getElementById('reserve-time').textContent=`${Math.floor(remaining/60)}:${String(remaining%60).padStart(2,'0')}`;document.getElementById('reserve-fill').style.width=`${remaining/600*100}%`;if(!remaining)clearInterval(reservationTimer)}
-    function startReservation(){reservationEndsAt=Date.now()+600000;updateReservation();reservationTimer=setInterval(updateReservation,1000)}
-    function renderQuestion(){
-      const q=questions[questionIndex];
-      document.getElementById('quiz-count').textContent=`Question ${questionIndex+1} of ${questions.length}`;
-      const pct=Math.round((questionIndex+1)/questions.length*100);
-      document.getElementById('quiz-percent').textContent=`${pct}%`;
-      document.getElementById('progress-fill').style.width=`${pct}%`;
-      document.getElementById('quiz-title').textContent=q.title;
-      document.getElementById('quiz-sub').textContent=q.sub;
-      const context=document.getElementById('quiz-context');
-      if(context){
-        context.textContent=q.context||'';
-        context.hidden=!q.context;
-      }
-      const options=document.getElementById('options');
-      options.replaceChildren();
-      q.options.forEach((option,index)=>{
-        const button=document.createElement('button');
-        button.className='option';
-        button.type='button';
-        button.innerHTML='<span class="option-content"><span class="radio" aria-hidden="true"></span><span class="option-text"></span></span><span class="arrow" aria-hidden="true">›</span>';
-        button.querySelector('.option-text').textContent=option;
-        if(q.recommended===index){
-          const badge=document.createElement('span');
-          badge.className='option-badge';
-          badge.textContent='Recommended';
-          button.querySelector('.option-text').append(badge);
-        }
-        button.addEventListener('click',()=>answer(option));
-        options.append(button);
-      });
+    let noticeIndex = 0;
+    const zone = document.getElementById('notifZone');
+    function showNotice() {
+      const [name, desc, amount] = notices[noticeIndex++ % notices.length];
+      const toast = document.createElement('div');
+      toast.className = 'toast';
+      toast.innerHTML = '<div class="toast-icon"><img src="' + INTERAC_LOGO + '" alt="Interac" /></div><div><strong>' + name + ' earned ' + amount + '</strong><span>' + desc + '</span></div>';
+      zone.appendChild(toast);
+      setTimeout(() => { toast.classList.add('out'); setTimeout(() => toast.remove(), 300); }, 4200);
     }
-    function answer(choice){
-      answers[questionIndex]=choice;
-      if(questionIndex<questions.length-1){
-        questionIndex++;
-        renderQuestion();
-        return;
-      }
-      const amountMatch=(answers[2]||'$500').match(/\$\d+/);
-      const pickedAmount=amountMatch?amountMatch[0]:'$500';
-      const heroEl=document.getElementById('picked-hero');
-      if(heroEl)heroEl.textContent=pickedAmount;
-      const amountEl=document.getElementById('picked-amount');
-      if(amountEl)amountEl.textContent=pickedAmount;
-      const badgeEl=document.getElementById('picked-badge');
-      if(badgeEl)badgeEl.textContent=pickedAmount;
-      const tipEl=document.getElementById('picked-tip-amount');
-      if(tipEl)tipEl.textContent=pickedAmount;
-      const haulEl=document.getElementById('picked-haul-title');
-      if(haulEl)haulEl.textContent=`Your reward (${pickedAmount})`;
-      const resultEcho=document.getElementById('result-echo');
-      if(resultEcho){
-        const use=answers[0]?answers[0].toLowerCase():'your reward';
-        resultEcho.textContent=`You selected a ${pickedAmount} Interac e-Transfer for ${use}. Select 21–29 on Freecash and complete 1+ deals to unlock.`;
-      }
-      cta.innerHTML=`Claim My ${pickedAmount} e-Transfer <span aria-hidden="true">→</span>`;
-      document.getElementById('quiz-screen').hidden=true;
-      document.getElementById('final-screen').hidden=false;
-      document.body.classList.add('final-state');
-      cta.hidden=false;
-      startReservation();
-      window.scrollTo(0,0);
-    }
-    let _fcLocked=false;function openFreecash(){if(_fcLocked)return;_fcLocked=true;setTimeout(()=>{_fcLocked=false},5000);window.location.href='https://www.haulbonus.com/click'}
-    const crucialModal=document.getElementById('crucial-modal');
-    const modalCloseBtn=document.getElementById('modal-close-btn');
-    const modalContinueBtn=document.getElementById('modal-continue-btn');
-    function showModal(){crucialModal.hidden=false;crucialModal.classList.add('open');modalCloseBtn.focus()}
-    function hideModal(){crucialModal.classList.remove('open');crucialModal.hidden=true}
-    cta.addEventListener('click',showModal);
-    document.getElementById('featured-cta').addEventListener('click',showModal);
-    modalCloseBtn.addEventListener('click',hideModal);
-    modalContinueBtn.addEventListener('click',openFreecash);
-    crucialModal.addEventListener('click',e=>{if(e.target===crucialModal)hideModal()});
-    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!crucialModal.hidden)hideModal()});
-    renderQuestion();
+    let seconds = 30 * 60;
+    setInterval(() => { if (seconds <= 0) return; seconds--; document.getElementById('countdown').textContent = Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0'); }, 1000);
+    document.getElementById('ctaBtn').addEventListener('click', function() {
+      if (typeof ttq !== 'undefined') ttq.track('ClickButton', {});
+    });
+    setTimeout(showNotice, 1800);
+    (function loop() { setTimeout(() => { showNotice(); loop(); }, 5000 + Math.random() * 2500); }());
   </script>
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"b4b963e87747408691ce4f0fcf86a782","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
